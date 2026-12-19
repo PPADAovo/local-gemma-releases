@@ -43,6 +43,7 @@ GitHub 로그인 없이 받을 수 있습니다. [처음 설치하기](#처음-�
 ## 처음 설치하기
 
 1. **[LocalGemma-Setup.exe 다운로드](https://github.com/PPADAovo/local-gemma-releases/releases/latest/download/LocalGemma-Setup.exe)** 후 실행합니다. 릴리즈의 `update.txt`는 앱이 읽는 업데이트 정보입니다.
+   현재 설치 파일에는 Windows 게시자 서명이 없어 보안 경고가 표시될 수 있습니다. [릴리즈 페이지](https://github.com/PPADAovo/local-gemma-releases/releases/latest)에서 파일의 SHA256 값을 확인할 수 있습니다.
 2. 바탕화면이나 시작 메뉴에서 **로컬 Gemma (배포판)**을 엽니다. 첫 설정을 다시 시작하려면 채팅창에 `/첫설정`을 입력하세요.
 3. **작업 승인 방식**을 고릅니다. 파일 변경이나 명령 실행, 앱 조작, 인터넷 사용 전에 직접 확인하려면 **승인 요청**을 선택하세요.
 4. 내 PC에서 모델을 실행하려면 안내에 따라 [Ollama](https://ollama.com/download/windows)와 모델을 별도로 설치합니다. 앱에서 메모리와 그래픽카드에 맞는 모델을 추천합니다. 모델별로 필요한 디스크 공간과 응답 속도가 다릅니다.
